@@ -1,0 +1,18 @@
+Statement,Header,Field Name,Field Value
+Statement,Data,Title,Activity Statement
+Statement,Data,Period,"January 1, 2026 - December 31, 2026"
+Account Information,Header,Field Name,Field Value
+Account Information,Data,Name,Voorbeeld Belegger
+Account Information,Data,Base Currency,EUR
+Financial Instrument Information,Header,Asset Category,Symbol,Description,Conid,Security ID,Underlying,Listing Exch,Multiplier,Type,Code
+Financial Instrument Information,Data,Stocks,IWDA,ISHARES CORE MSCI WORLD,12345,IE00B4L5Y983,IWDA,AEB,1,ETF,
+Financial Instrument Information,Data,Stocks,MSFT,MICROSOFT CORP,272093,US5949181045,MSFT,NASDAQ,1,COMMON,
+Trades,Header,DataDiscriminator,Asset Category,Currency,Symbol,Date/Time,Quantity,T. Price,C. Price,Proceeds,Comm/Fee,Basis,Realized P/L,MTM P/L,Code
+Trades,Data,Order,Stocks,EUR,IWDA,"2026-02-03, 09:35:10",50,88.40,90.10,-4420,-3,-4423,0,85,O
+Trades,Data,Order,Stocks,USD,MSFT,"2026-03-18, 16:02:44",20,410.00,405.00,-8200,-2,-8202,0,-100,O
+Trades,Data,Order,Stocks,EUR,IWDA,"2026-07-09, 10:11:02",-30,97.25,96.80,2917.5,-3,-2652,262.5,-13.5,C
+Trades,Data,SubTotal,,Stocks,EUR,IWDA,,20,,,,,-1770.5,262.5,71.5,
+Trades,Data,Order,Stocks,USD,MSFT,"2026-10-14, 15:30:00",-20,455.00,456.00,9100,-2,-8202,896,20,C
+Trades,Data,SubTotal,,Stocks,USD,MSFT,,0,,,,,0,896,20,
+Trades,Data,Total,,Stocks,EUR,,,,,,,,,,
+Trades,Data,Order,Forex,USD,EUR.USD,"2026-03-18, 16:02:44",-8202,1.0870,1.0865,8916.28,-2,0,0,0,

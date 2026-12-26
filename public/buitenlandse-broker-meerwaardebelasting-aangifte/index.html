@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="nl-BE">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buitenlandse broker: meerwaardebelasting aangeven</title>
+  <meta name="description" content="Beleg je bij DEGIRO of Interactive Brokers? Zo geef je je meerwaarden van 2026 zelf aan in België. Bereken ze bruto en per effectenrekening, lokaal." />
+  <link rel="canonical" href="https://trzonne.github.io/meerwaarde-calculator/buitenlandse-broker-meerwaardebelasting-aangifte/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="nl_BE" />
+  <meta property="og:url" content="https://trzonne.github.io/meerwaarde-calculator/buitenlandse-broker-meerwaardebelasting-aangifte/" />
+  <meta property="og:title" content="Buitenlandse broker: meerwaardebelasting aangeven" />
+  <meta property="og:description" content="Beleg je bij DEGIRO of Interactive Brokers? Zo geef je je meerwaarden van 2026 zelf aan in België. Bereken ze bruto en per effectenrekening, lokaal." />
+</head>
+<body>
+  <main>
+    <h1>Meerwaardebelasting aangeven bij een buitenlandse broker</h1>
+    <p>Een in België gevestigde bank of broker kan 10% roerende voorheffing inhouden op je meerwaarden. Bij een buitenlandse broker zoals DEGIRO of Interactive Brokers gebeurt dat niet. Je geeft de meerwaarden van inkomstenjaar 2026 dan zelf aan in je aangifte personenbelasting, aanslagjaar 2027.</p>
+    <p>Ook bij een Belgische tussenpersoon die inhoudt, kan de aangifte nodig zijn. Die inhouding houdt geen rekening met de vrijstelling, met minderwaarden of met een hogere historische aankoopprijs. Wil je die gebruiken, dan doe je dat via je aangifte. Ingehouden roerende voorheffing op vrijgestelde meerwaarden kun je via je aangifte terugvragen.</p>
+
+    <h2>Wat je per broker exporteert</h2>
+    <ul>
+      <li><strong>DEGIRO:</strong> Transactions.csv.</li>
+      <li><strong>Interactive Brokers:</strong> het Activity Statement als CSV. Gebruik niet de kolommen "Basis" of "Realized P/L", want daar zitten commissies in.</li>
+      <li><strong>Bolero en Saxo:</strong> de export is een XLSX-bestand. De calculator leest XLSX rechtstreeks in je browser.</li>
+      <li><strong>Andere broker:</strong> laad een CSV- of XLSX-bestand en koppel de kolommen zelf.</li>
+    </ul>
+
+    <h2>Rekenregels die de uitkomst bepalen</h2>
+    <ul>
+      <li>Bruto: kosten en beurstaks (TOB) trek je niet af.</li>
+      <li>FIFO per effectenrekening. Heb je rekeningen bij meerdere brokers, dan heeft elke rekening haar eigen FIFO-berekening.</li>
+      <li>Minderwaarden uit 2026 binnen dezelfde categorie verminderen je meerwaarden van 2026. Ze gaan niet mee naar een volgend jaar.</li>
+      <li>Vrijstelling van € 10.000 voor aanslagjaar 2027, per persoon en over al je rekeningen samen. Daarna 10%.</li>
+      <li>Effecten in vreemde munt reken je om met de wisselkoers van de aankoopdag en van de verkoopdag. Valutawinst of -verlies zit dus in de meerwaarde.</li>
+    </ul>
+
+    <p>Je bestanden blijven op je eigen toestel. Tot en met 3 verkopen is de calculator gratis.</p>
+    <p><a class="btn" href="https://trzonne.github.io/meerwaarde-calculator/">Bereken je meerwaardebelasting voor je aangifte</a></p>
+    <p><small>Hulpmiddel, geen fiscaal advies. Controleer de uitkomst.</small></p>
+  </main>
+    <footer>
+      <p>
+        <a href="../">Meerwaardebelasting berekenen</a> ·
+        <a href="../degiro-meerwaardebelasting-berekenen/">DEGIRO</a> ·
+        <a href="../buitenlandse-broker-meerwaardebelasting-aangifte/">Buitenlandse broker</a> ·
+        <a href="../fotomoment-31-december-2025-meerwaardebelasting/">Fotomoment 31 december 2025</a>
+      </p>
+    </footer>
+</body>
+</html>
